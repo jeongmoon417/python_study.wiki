@@ -40,3 +40,13 @@ lternative.
 * AutoLocator : 좋은 곳의 n 이하의 간격을 선택	
 * LogLocator : 로그 축에 장속 결정 (determine the tick locations for log axes)
 
+
+
+## Other types of plots
+![](http://www.labri.fr/perso/nrougier/teaching/matplotlib/figures/plot.png)
+![](http://www.labri.fr/perso/nrougier/teaching/matplotlib/figures/scatter.png)
+![](http://www.labri.fr/perso/nrougier/teaching/matplotlib/figures/bar.png)
+![](http://www.labri.fr/perso/nrougier/teaching/matplotlib/figures/contour.png)
+![](http://www.labri.fr/perso/nrougier/teaching/matplotlib/figures/imshow.png)
+![](http://www.labri.fr/perso/nrougier/teaching/matplotlib/figures/pie.png)
+등등..
