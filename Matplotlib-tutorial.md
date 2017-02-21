@@ -7,12 +7,13 @@ A figure is the windows in the GUI that has "Figure #" as title. Figures are num
 유저 인터페이스의 전체 윈도우, Figure #의 제목을 가짐
 
 **Argument	Default        	           Description**
-num	        1	                   number of figure (수)
-figsize 	figure.figsize	           figure size in in inches (width, height) (인치 사이즈)
-dpi     	figure.dpi	           resolution in dots per inch (인치 당 점)
-facecolor	figure.facecolor	   color of the drawing background (배경색)
-edgecolor	figure.edgecolor	   color of edge around the drawing background (모서리 색)
-frameon	        True	                   draw figure frame or not (프래임을 그릴지)
+* num	        / 1	                   / number of figure (수)
+* figsize 	/ figure.figsize	   / figure size in in inches (width, height) (인치 사이즈)
+* dpi     	/ figure.dpi	           / resolution in dots per inch (인치 당 점)
+* facecolor	/ figure.facecolor	   / color of the drawing background (배경색)
+* edgecolor	/ figure.edgecolor	   / color of edge around the drawing background (모서리 색)
+* frameon	/  True	                   / draw figure frame or not (프래임을 그릴지)
+
 The defaults can be specified in the resource file and will be used most of the time. Only the number of the figure is frequently changed.
 
 When you work with the GUI you can close a figure by clicking on the x in the upper right corner. But you can close a figure programmatically by calling close. Depending on the argument it closes (1) the current figure (no argument), (2) a specific figure (figure number or figure instance as argument), or (3) all figures (all as argument).
