@@ -1,1 +1,1 @@
-Welcome to the python_study wiki!
+PYTHON에 관한 문서 또는 내용 정리 :)
